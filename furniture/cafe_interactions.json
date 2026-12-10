@@ -1,11 +1,11 @@
 {
   "version": 1,
   "stats": {
-    "furnitureCount": 217,
-    "studentMotionFiles": 232,
-    "studentMotionClips": 364,
-    "interactionCount": 249,
-    "multiStudentInteractions": 20
+    "furnitureCount": 222,
+    "studentMotionFiles": 238,
+    "studentMotionClips": 374,
+    "interactionCount": 256,
+    "multiStudentInteractions": 21
   },
   "furniture": {
     "my_abydosclassroom_01_cycle": {
@@ -1673,6 +1673,79 @@
         "my_event096_metalstage_01",
         "my_event096_metalstage_01_Idle",
         "my_event096_metalstage_Idle"
+      ]
+    },
+    "my_event097_computerbench": {
+      "glb": "furniture/my_event097_computerbench.glb",
+      "rootNode": "my_event097_computerbench_Mesh",
+      "bytes": 714872,
+      "meshes": 2,
+      "materials": 2,
+      "textures": 1,
+      "animations": [
+        "my_event097_computerbench_01_Idle",
+        "my_event097_computerbench_Idle",
+        "my_event097_computerbench_01"
+      ]
+    },
+    "my_event097_racinggame": {
+      "glb": "furniture/my_event097_racinggame.glb",
+      "rootNode": "my_event097_racinggame_Mesh",
+      "bytes": 1241544,
+      "meshes": 4,
+      "materials": 3,
+      "textures": 1,
+      "animations": [
+        "my_event097_racinggame_Idle",
+        "my_event097_racinggame_01",
+        "my_event097_racinggame_02",
+        "my_event097_racinggame_03"
+      ]
+    },
+    "my_event098_blanketset": {
+      "glb": "furniture/my_event098_blanketset.glb",
+      "rootNode": "my_event098_blanketset",
+      "bytes": 661604,
+      "meshes": 2,
+      "materials": 1,
+      "textures": 1,
+      "animations": [
+        "my_event098_blanketset_Idle",
+        "my_event098_blanketset_01"
+      ]
+    },
+    "my_event098_fancychair": {
+      "glb": "furniture/my_event098_fancychair.glb",
+      "rootNode": "my_event098_fancychair",
+      "bytes": 527472,
+      "meshes": 2,
+      "materials": 2,
+      "textures": 1,
+      "animations": [
+        "my_event098_fancychair_01_Idle",
+        "my_event098_fancychair_Idle",
+        "my_event098_fancychair_01"
+      ]
+    },
+    "my_event098_flowertable": {
+      "glb": "furniture/my_event098_flowertable.glb",
+      "rootNode": "my_event098_flowertable_Mesh",
+      "bytes": 3358088,
+      "meshes": 9,
+      "materials": 9,
+      "textures": 1,
+      "animations": [
+        "Cafe_chocolatecafe_01_p_table_02_Eat_Idle",
+        "my_event098_flowertable_Idle",
+        "Cafe_chocolatecafe_01_p_table_02_Eat_01",
+        "Cafe_chocolatecafe_01_p_table_02_Eat_02",
+        "Cafe_chocolatecafe_01_p_table_02_Eat_03",
+        "Cafe_chocolatecafe_01_p_table_02_Eat_04",
+        "my_event098_flowertable_01",
+        "my_halloween_01_p_table_02_01",
+        "my_halloween_01_p_table_02_02",
+        "my_halloween_01_p_table_02_03",
+        "my_newyearpath_kotatsu_Serika_Newyear_01"
       ]
     },
     "my_event11_stool01": {
@@ -4158,6 +4231,15 @@
         "CH0321_Cafe_my_event096_chemicalbench_01"
       ]
     },
+    "ch0322": {
+      "studentGlb": "Rana.glb",
+      "motionGlb": "furniture/motions/ch0322.glb",
+      "bytes": 1683104,
+      "clips": [
+        "CH0322_Cafe_my_event097_computerbench_01",
+        "CH0322_Cafe_my_event097_computerbench_01_Idle"
+      ]
+    },
     "ch0325": {
       "studentGlb": "Suzumi (Magical).glb",
       "motionGlb": "furniture/motions/ch0325.glb",
@@ -4175,6 +4257,14 @@
         "CH0326_Cafe_my_event085_giveawaytable_02_Idle",
         "CH0326_Cafe_my_event085_giveawaytable_02",
         "CH0326_Cafe_my_event085_giveawaytable_03"
+      ]
+    },
+    "ch0327": {
+      "studentGlb": "Shimiko (Magical).glb",
+      "motionGlb": "furniture/motions/ch0327.glb",
+      "bytes": 1779884,
+      "clips": [
+        "CH0327_Cafe_my_event098_blanketset_01"
       ]
     },
     "ch0328": {
@@ -4247,6 +4337,23 @@
       "clips": [
         "CH0337_Cafe_my_event089_multitable_01",
         "CH0337_Cafe_my_event089_multitable_01_Idle"
+      ]
+    },
+    "ch0339": {
+      "studentGlb": "Manami.glb",
+      "motionGlb": "furniture/motions/ch0339.glb",
+      "bytes": 1881928,
+      "clips": [
+        "CH0339_Cafe_my_event098_fancychair_01",
+        "CH0339_Cafe_my_event098_fancychair_Idle"
+      ]
+    },
+    "ch0340": {
+      "studentGlb": "Urara.glb",
+      "motionGlb": "furniture/motions/ch0340.glb",
+      "bytes": 5766220,
+      "clips": [
+        "CH0340_Cafe_my_event098_flowertable_01"
       ]
     },
     "ch0344": {
@@ -4334,6 +4441,24 @@
       "bytes": 3612940,
       "clips": [
         "CH0369_Cafe_my_event095_divingpool_01"
+      ]
+    },
+    "ch0379": {
+      "studentGlb": "Hifumi (Racing).glb",
+      "motionGlb": "furniture/motions/ch0379.glb",
+      "bytes": 7464516,
+      "clips": [
+        "CH0379_Cafe_my_event097_racinggame_02",
+        "CH0379_Cafe_my_event097_racinggame_03"
+      ]
+    },
+    "ch0380": {
+      "studentGlb": "Azusa (Racing).glb",
+      "motionGlb": "furniture/motions/ch0380.glb",
+      "bytes": 7128672,
+      "clips": [
+        "CH0380_Cafe_my_event097_racinggame_01",
+        "CH0380_Cafe_my_event097_racinggame_03"
       ]
     },
     "ch9996": {
@@ -21264,161 +21389,6 @@
       ]
     },
     {
-      "id": "my_event073_idolstage__RequiredTrack_10105_10106_16016",
-      "furnitureId": "my_event073_idolstage",
-      "furnitureGlb": "furniture/my_event073_idolstage.glb",
-      "groupTrack": "RequiredTrack_10105_10106_16016",
-      "duration": 4.666667,
-      "loop": true,
-      "multiStudent": true,
-      "furnitureTracks": [
-        {
-          "rootNode": "my_event073_idolstage_Mesh",
-          "trackName": "my_event073_Idolstage",
-          "segments": [
-            {
-              "clip": "my_event073_idolstage_Idle",
-              "start": 0.0,
-              "duration": 0.066667,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ]
-        }
-      ],
-      "studentSlots": [
-        {
-          "trackName": "10105",
-          "studentCode": "ch0273",
-          "studentGlb": "Mari (Idol).glb",
-          "motionGlb": "furniture/motions/ch0273.glb",
-          "anchor": {
-            "position": [
-              0,
-              0,
-              0
-            ],
-            "quaternion": [
-              0,
-              0,
-              0,
-              1
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          "segments": [
-            {
-              "clip": "CH0273_Cafe_my_event073_idolstage_02_Idle",
-              "start": 0.0,
-              "duration": 4.666667,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ],
-          "events": [
-            {
-              "clip": "CH0273_Cafe_my_event073_idolstage_02_Idle",
-              "time": 0.0,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 704,
-              "floatParam": 0.0
-            }
-          ]
-        },
-        {
-          "trackName": "10106",
-          "studentCode": "ch0274",
-          "studentGlb": "Sakurako (Idol).glb",
-          "motionGlb": "furniture/motions/ch0274.glb",
-          "anchor": {
-            "position": [
-              0,
-              0,
-              0
-            ],
-            "quaternion": [
-              0,
-              0,
-              0,
-              1
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          "segments": [
-            {
-              "clip": "CH0274_Cafe_my_event073_idolstage_02_Idle",
-              "start": 0.0,
-              "duration": 4.666667,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ],
-          "events": [
-            {
-              "clip": "CH0274_Cafe_my_event073_idolstage_02_Idle",
-              "time": 0.0,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 704,
-              "floatParam": 0.0
-            }
-          ]
-        },
-        {
-          "trackName": "16016",
-          "studentCode": "ch0275",
-          "studentGlb": "Mine (Idol).glb",
-          "motionGlb": "furniture/motions/ch0275.glb",
-          "anchor": {
-            "position": [
-              0,
-              0,
-              0
-            ],
-            "quaternion": [
-              0,
-              0,
-              0,
-              1
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          "segments": [
-            {
-              "clip": "CH0275_Cafe_my_event073_idolstage_02_Idle",
-              "start": 0.0,
-              "duration": 4.666667,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ],
-          "events": [
-            {
-              "clip": "CH0275_Cafe_my_event073_idolstage_02_Idle",
-              "time": 0.0,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 300,
-              "floatParam": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "my_event073_idolstage__MakeTrack_10105",
       "furnitureId": "my_event073_idolstage",
       "furnitureGlb": "furniture/my_event073_idolstage.glb",
@@ -21912,6 +21882,161 @@
             {
               "clip": "CH0275_Cafe_my_event073_idolstage_01",
               "time": 20.499794,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 300,
+              "floatParam": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_event073_idolstage__RequiredTrack_10105_10106_16016",
+      "furnitureId": "my_event073_idolstage",
+      "furnitureGlb": "furniture/my_event073_idolstage.glb",
+      "groupTrack": "RequiredTrack_10105_10106_16016",
+      "duration": 4.666667,
+      "loop": true,
+      "multiStudent": true,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event073_idolstage_Mesh",
+          "trackName": "my_event073_Idolstage",
+          "segments": [
+            {
+              "clip": "my_event073_idolstage_Idle",
+              "start": 0.0,
+              "duration": 0.066667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "10105",
+          "studentCode": "ch0273",
+          "studentGlb": "Mari (Idol).glb",
+          "motionGlb": "furniture/motions/ch0273.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0273_Cafe_my_event073_idolstage_02_Idle",
+              "start": 0.0,
+              "duration": 4.666667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0273_Cafe_my_event073_idolstage_02_Idle",
+              "time": 0.0,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 704,
+              "floatParam": 0.0
+            }
+          ]
+        },
+        {
+          "trackName": "10106",
+          "studentCode": "ch0274",
+          "studentGlb": "Sakurako (Idol).glb",
+          "motionGlb": "furniture/motions/ch0274.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0274_Cafe_my_event073_idolstage_02_Idle",
+              "start": 0.0,
+              "duration": 4.666667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0274_Cafe_my_event073_idolstage_02_Idle",
+              "time": 0.0,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 704,
+              "floatParam": 0.0
+            }
+          ]
+        },
+        {
+          "trackName": "16016",
+          "studentCode": "ch0275",
+          "studentGlb": "Mine (Idol).glb",
+          "motionGlb": "furniture/motions/ch0275.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0275_Cafe_my_event073_idolstage_02_Idle",
+              "start": 0.0,
+              "duration": 4.666667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0275_Cafe_my_event073_idolstage_02_Idle",
+              "time": 0.0,
               "function": "SetMouthTile",
               "stringParam": "",
               "intParam": 300,
@@ -26547,171 +26672,6 @@
       ]
     },
     {
-      "id": "my_event082_breakingwatermelon__MakeTrack_26015",
-      "furnitureId": "my_event082_breakingwatermelon",
-      "furnitureGlb": "furniture/my_event082_breakingwatermelon.glb",
-      "groupTrack": "MakeTrack_26015",
-      "duration": 39.4,
-      "loop": true,
-      "multiStudent": false,
-      "furnitureTracks": [
-        {
-          "rootNode": "my_event082_breakingwatermelon_Mesh2",
-          "trackName": "my_event082_breakingwatermelon",
-          "segments": [
-            {
-              "clip": "my_event082_breakingwatermelon_01",
-              "start": 0.0,
-              "duration": 39.4,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ]
-        }
-      ],
-      "studentSlots": [
-        {
-          "trackName": "26015",
-          "studentCode": "ch0292",
-          "studentGlb": "Ichika (Swimsuit).glb",
-          "motionGlb": "furniture/motions/ch0292.glb",
-          "anchor": {
-            "position": [
-              0,
-              0,
-              0
-            ],
-            "quaternion": [
-              0,
-              0,
-              0,
-              1
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          "segments": [
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "start": 0.0,
-              "duration": 39.4,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ],
-          "events": [
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 0.0,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 704,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 4.366623,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 507,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 5.833275,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 107,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 9.133242,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 402,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 10.466562,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 401,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 12.833205,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 706,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 18.799812,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 404,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 30.56636,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 402,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 31.833015,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 704,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 33.599663,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 706,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 34.332989,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 404,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 35.566311,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 705,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
-              "time": 35.899639,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 704,
-              "floatParam": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "my_event082_breakingwatermelon__MakeTrack_10124",
       "furnitureId": "my_event082_breakingwatermelon",
       "furnitureGlb": "furniture/my_event082_breakingwatermelon.glb",
@@ -26923,6 +26883,171 @@
             {
               "clip": "CH0291_Cafe_my_event082_breakingwatermelon_02",
               "time": 13.533198,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 704,
+              "floatParam": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_event082_breakingwatermelon__MakeTrack_26015",
+      "furnitureId": "my_event082_breakingwatermelon",
+      "furnitureGlb": "furniture/my_event082_breakingwatermelon.glb",
+      "groupTrack": "MakeTrack_26015",
+      "duration": 39.4,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event082_breakingwatermelon_Mesh2",
+          "trackName": "my_event082_breakingwatermelon",
+          "segments": [
+            {
+              "clip": "my_event082_breakingwatermelon_01",
+              "start": 0.0,
+              "duration": 39.4,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "26015",
+          "studentCode": "ch0292",
+          "studentGlb": "Ichika (Swimsuit).glb",
+          "motionGlb": "furniture/motions/ch0292.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "start": 0.0,
+              "duration": 39.4,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 0.0,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 704,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 4.366623,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 507,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 5.833275,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 107,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 9.133242,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 402,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 10.466562,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 401,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 12.833205,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 706,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 18.799812,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 404,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 30.56636,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 402,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 31.833015,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 704,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 33.599663,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 706,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 34.332989,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 404,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 35.566311,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 705,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0292_Cafe_my_event082_breakingwatermelon_01",
+              "time": 35.899639,
               "function": "SetMouthTile",
               "stringParam": "",
               "intParam": 704,
@@ -39853,6 +39978,1271 @@
       ]
     },
     {
+      "id": "my_event097_computerbench__RequiredTrack_26017",
+      "furnitureId": "my_event097_computerbench",
+      "furnitureGlb": "furniture/my_event097_computerbench.glb",
+      "groupTrack": "RequiredTrack_26017",
+      "duration": 28.5,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event097_computerbench_Mesh",
+          "trackName": "my_event097_computerbench_01",
+          "segments": [
+            {
+              "clip": "my_event097_computerbench_01_Idle",
+              "start": 0.0,
+              "duration": 10.0,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            },
+            {
+              "clip": "my_event097_computerbench_01",
+              "start": 10.0,
+              "duration": 8.5,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            },
+            {
+              "clip": "my_event097_computerbench_01_Idle",
+              "start": 18.5,
+              "duration": 10.0,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "26017",
+          "studentCode": "ch0322",
+          "studentGlb": "Rana.glb",
+          "motionGlb": "furniture/motions/ch0322.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01_Idle",
+              "start": 0.0,
+              "duration": 10.0,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01",
+              "start": 10.0,
+              "duration": 8.5,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01_Idle",
+              "start": 18.5,
+              "duration": 10.0,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01_Idle",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 200
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01_Idle",
+              "time": 10.0,
+              "fn": "SetMouthTile",
+              "intParam": 200
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 200
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01",
+              "time": 0.2667,
+              "fn": "SetMouthTile",
+              "intParam": 300
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01",
+              "time": 2.8333,
+              "fn": "SetMouthTile",
+              "intParam": 504
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01",
+              "time": 3.9,
+              "fn": "SetMouthTile",
+              "intParam": 300
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01",
+              "time": 5.0333,
+              "fn": "SetMouthTile",
+              "intParam": 300
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01",
+              "time": 7.3333,
+              "fn": "SetMouthTile",
+              "intParam": 300
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01",
+              "time": 8.2333,
+              "fn": "SetMouthTile",
+              "intParam": 200
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01_Idle",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 200
+            },
+            {
+              "clip": "CH0322_Cafe_my_event097_computerbench_01_Idle",
+              "time": 10.0,
+              "fn": "SetMouthTile",
+              "intParam": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_event097_racinggame__MakeTrack_10153",
+      "furnitureId": "my_event097_racinggame",
+      "furnitureGlb": "furniture/my_event097_racinggame.glb",
+      "groupTrack": "MakeTrack_10153",
+      "duration": 38.033333,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event097_racinggame_Mesh",
+          "trackName": "my_event097_racinggame_01",
+          "segments": [
+            {
+              "clip": "my_event097_racinggame_02",
+              "start": 0.0,
+              "duration": 38.033333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "10153",
+          "studentCode": "ch0379",
+          "studentGlb": "Hifumi (Racing).glb",
+          "motionGlb": "furniture/motions/ch0379.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "start": 0.0,
+              "duration": 38.033333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 1.2667,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 2.8333,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 4.4333,
+              "fn": "SetMouthTile",
+              "intParam": 305
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 5.4666,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 6.3999,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 8.2666,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 9.2999,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 10.1332,
+              "fn": "SetMouthTile",
+              "intParam": 305
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 14.2332,
+              "fn": "SetMouthTile",
+              "intParam": 107
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 15.4665,
+              "fn": "SetMouthTile",
+              "intParam": 305
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 16.3998,
+              "fn": "SetMouthTile",
+              "intParam": 605
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 16.7665,
+              "fn": "SetMouthTile",
+              "intParam": 107
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 17.9332,
+              "fn": "SetMouthTile",
+              "intParam": 305
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 19.6998,
+              "fn": "SetMouthTile",
+              "intParam": 107
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 20.5998,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 22.0664,
+              "fn": "SetMouthTile",
+              "intParam": 305
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 24.1331,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 24.7998,
+              "fn": "SetMouthTile",
+              "intParam": 506
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 27.2997,
+              "fn": "SetMouthTile",
+              "intParam": 502
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 27.8331,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 28.1664,
+              "fn": "SetMouthTile",
+              "intParam": 501
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 29.3333,
+              "fn": "AniEvt_InstantiateFx",
+              "intParam": 0
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 29.433,
+              "fn": "SetMouthTile",
+              "intParam": 205
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 31.3664,
+              "fn": "SetMouthTile",
+              "intParam": 506
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 33.433,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_02",
+              "time": 34.533,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_event097_racinggame__MakeTrack_20063",
+      "furnitureId": "my_event097_racinggame",
+      "furnitureGlb": "furniture/my_event097_racinggame.glb",
+      "groupTrack": "MakeTrack_20063",
+      "duration": 29.466667,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event097_racinggame_Mesh",
+          "trackName": "my_event097_racinggame_01",
+          "segments": [
+            {
+              "clip": "my_event097_racinggame_01",
+              "start": 0.0,
+              "duration": 29.466667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "20063",
+          "studentCode": "ch0380",
+          "studentGlb": "Azusa (Racing).glb",
+          "motionGlb": "furniture/motions/ch0380.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "start": 0.0,
+              "duration": 29.466667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 602
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 2.3,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 4.6333,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 7.2333,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 8.4666,
+              "fn": "SetMouthTile",
+              "intParam": 605
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 11.5666,
+              "fn": "SetMouthTile",
+              "intParam": 107
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 13.0332,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 15.1332,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 17.7998,
+              "fn": "SetMouthTile",
+              "intParam": 605
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 18.4331,
+              "fn": "SetMouthTile",
+              "intParam": 504
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_01",
+              "time": 20.5331,
+              "fn": "SetMouthTile",
+              "intParam": 602
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_event097_racinggame__RequiredTrack_10153_20063",
+      "furnitureId": "my_event097_racinggame",
+      "furnitureGlb": "furniture/my_event097_racinggame.glb",
+      "groupTrack": "RequiredTrack_10153_20063",
+      "duration": 39.666667,
+      "loop": true,
+      "multiStudent": true,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event097_racinggame_Mesh",
+          "trackName": "my_event097_racinggame_01",
+          "segments": [
+            {
+              "clip": "my_event097_racinggame_03",
+              "start": 0.0,
+              "duration": 39.666667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "10153",
+          "studentCode": "ch0379",
+          "studentGlb": "Hifumi (Racing).glb",
+          "motionGlb": "furniture/motions/ch0379.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "start": 0.0,
+              "duration": 39.666667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 0.5333,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 1.5667,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 2.4,
+              "fn": "SetMouthTile",
+              "intParam": 305
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 6.4999,
+              "fn": "SetMouthTile",
+              "intParam": 107
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 7.7333,
+              "fn": "SetMouthTile",
+              "intParam": 305
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 8.6666,
+              "fn": "SetMouthTile",
+              "intParam": 605
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 9.0332,
+              "fn": "SetMouthTile",
+              "intParam": 107
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 10.1999,
+              "fn": "SetMouthTile",
+              "intParam": 305
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 11.9665,
+              "fn": "SetMouthTile",
+              "intParam": 107
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 12.8665,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 14.3332,
+              "fn": "SetMouthTile",
+              "intParam": 305
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 16.3998,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 17.9332,
+              "fn": "SetMouthTile",
+              "intParam": 506
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 20.4331,
+              "fn": "SetMouthTile",
+              "intParam": 502
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 20.9665,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 21.2998,
+              "fn": "SetMouthTile",
+              "intParam": 501
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 22.2998,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 23.5998,
+              "fn": "SetMouthTile",
+              "intParam": 501
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 24.3331,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 25.7664,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 27.2664,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 28.9664,
+              "fn": "SetMouthTile",
+              "intParam": 500
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 29.4664,
+              "fn": "SetMouthTile",
+              "intParam": 500
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 30.5997,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 31.6663,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 31.9663,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 33.4663,
+              "fn": "SetMouthTile",
+              "intParam": 500
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 35.7996,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 39.0329,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0379_Cafe_my_event097_racinggame_03",
+              "time": 39.6663,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            }
+          ]
+        },
+        {
+          "trackName": "20063",
+          "studentCode": "ch0380",
+          "studentGlb": "Azusa (Racing).glb",
+          "motionGlb": "furniture/motions/ch0380.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "start": 0.0,
+              "duration": 39.666667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 0.6667,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 2.8,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 8.2666,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 9.0332,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 13.2332,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 16.8998,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 20.5331,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 20.7665,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 21.0998,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 21.5331,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 23.3998,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 25.9664,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 29.3664,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 30.133,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 30.833,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 31.433,
+              "fn": "SetMouthTile",
+              "intParam": 201
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 33.1663,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 34.833,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 37.1996,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 37.8663,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0380_Cafe_my_event097_racinggame_03",
+              "time": 39.3329,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_event098_blanketset__RequiredTrack_10155",
+      "furnitureId": "my_event098_blanketset",
+      "furnitureGlb": "furniture/my_event098_blanketset.glb",
+      "groupTrack": "RequiredTrack_10155",
+      "duration": 19.233333,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event098_blanketset",
+          "trackName": "my_event098_blanketset_01",
+          "segments": [
+            {
+              "clip": "my_event098_blanketset_01",
+              "start": 0.0,
+              "duration": 19.233333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "10155",
+          "studentCode": "ch0327",
+          "studentGlb": "Shimiko (Magical).glb",
+          "motionGlb": "furniture/motions/ch0327.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "start": 0.0,
+              "duration": 19.233333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 1.7,
+              "fn": "SetMouthTile",
+              "intParam": 705
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 5.3333,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 7.2,
+              "fn": "SetMouthTile",
+              "intParam": 3
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 8.7,
+              "fn": "SetMouthTile",
+              "intParam": 707
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 10.5667,
+              "fn": "SetMouthTile",
+              "intParam": 102
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 14.4,
+              "fn": "SetMouthTile",
+              "intParam": 604
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 14.6,
+              "fn": "SetMouthTile",
+              "intParam": 205
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 16.7667,
+              "fn": "SetMouthTile",
+              "intParam": 604
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 18.8667,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_event098_fancychair__RequiredTrack_10154",
+      "furnitureId": "my_event098_fancychair",
+      "furnitureGlb": "furniture/my_event098_fancychair.glb",
+      "groupTrack": "RequiredTrack_10154",
+      "duration": 18.333333,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event098_fancychair",
+          "trackName": "my_event098_fancychair_01",
+          "segments": [
+            {
+              "clip": "my_event098_fancychair_01_Idle",
+              "start": 11.333333,
+              "duration": 7.0,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            },
+            {
+              "clip": "my_event098_fancychair_01",
+              "start": 0.0,
+              "duration": 11.333333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "10154",
+          "studentCode": "ch0339",
+          "studentGlb": "Manami.glb",
+          "motionGlb": "furniture/motions/ch0339.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0339_Cafe_my_event098_fancychair_01",
+              "start": 0.0,
+              "duration": 11.333333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            },
+            {
+              "clip": "CH0339_Cafe_my_event098_fancychair_Idle",
+              "start": 11.333333,
+              "duration": 7.0,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": []
+        }
+      ]
+    },
+    {
+      "id": "my_event098_flowertable__RequiredTrack_20064",
+      "furnitureId": "my_event098_flowertable",
+      "furnitureGlb": "furniture/my_event098_flowertable.glb",
+      "groupTrack": "RequiredTrack_20064",
+      "duration": 37.0,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event098_flowertable_Mesh",
+          "trackName": "my_event098_flowertable_01",
+          "segments": [
+            {
+              "clip": "my_event098_flowertable_01",
+              "start": 0.0,
+              "duration": 37.0,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "20064",
+          "studentCode": "ch0340",
+          "studentGlb": "Urara.glb",
+          "motionGlb": "furniture/motions/ch0340.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "start": 0.0,
+              "duration": 37.0,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 1.2,
+              "fn": "SetMouthTile",
+              "intParam": 300
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 8.1,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 9.5333,
+              "fn": "SetMouthTile",
+              "intParam": 300
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 11.2,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 13.8333,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 15.5,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 20.1333,
+              "fn": "SetMouthTile",
+              "intParam": 300
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 22.4667,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 24.0667,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 26.9,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 27.6333,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 32.6667,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 35.2667,
+              "fn": "SetMouthTile",
+              "intParam": 401
+            },
+            {
+              "clip": "CH0340_Cafe_my_event098_flowertable_01",
+              "time": 36.5,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "my_event11_stool01__RequiredTrack_20019",
       "furnitureId": "my_event11_stool01",
       "furnitureGlb": "furniture/my_event11_stool01.glb",
@@ -41217,6 +42607,107 @@
       ]
     },
     {
+      "id": "my_event15_teapartytable__MakeTrack_10059",
+      "furnitureId": "my_event15_teapartytable",
+      "furnitureGlb": "furniture/my_event15_teapartytable.glb",
+      "groupTrack": "MakeTrack_10059",
+      "duration": 22.533333,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event15_teapartytable_Mesh",
+          "trackName": "my_event15_teapartytable",
+          "segments": [
+            {
+              "clip": "my_event15_teapartytable_Idle",
+              "start": 0.0,
+              "duration": 22.533333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "10059",
+          "studentCode": "ch0069",
+          "studentGlb": "Mika.glb",
+          "motionGlb": "furniture/motions/ch0069.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0069_my_event15_teapartytable",
+              "start": 0.0,
+              "duration": 22.533333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0069_my_event15_teapartytable",
+              "time": 0.0,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 300,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0069_my_event15_teapartytable",
+              "time": 0.266667,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 705,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0069_my_event15_teapartytable",
+              "time": 2.7,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 404,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0069_my_event15_teapartytable",
+              "time": 7.233334,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 300,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "CH0069_my_event15_teapartytable",
+              "time": 9.6,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 404,
+              "floatParam": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "my_event15_teapartytable__MakeTrack_10110",
       "furnitureId": "my_event15_teapartytable",
       "furnitureGlb": "furniture/my_event15_teapartytable.glb",
@@ -41323,107 +42814,6 @@
             }
           ]
         },
-        {
-          "trackName": "10059",
-          "studentCode": "ch0069",
-          "studentGlb": "Mika.glb",
-          "motionGlb": "furniture/motions/ch0069.glb",
-          "anchor": {
-            "position": [
-              0,
-              0,
-              0
-            ],
-            "quaternion": [
-              0,
-              0,
-              0,
-              1
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          "segments": [
-            {
-              "clip": "CH0069_my_event15_teapartytable",
-              "start": 0.0,
-              "duration": 22.533333,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ],
-          "events": [
-            {
-              "clip": "CH0069_my_event15_teapartytable",
-              "time": 0.0,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 300,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0069_my_event15_teapartytable",
-              "time": 0.266667,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 705,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0069_my_event15_teapartytable",
-              "time": 2.7,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 404,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0069_my_event15_teapartytable",
-              "time": 7.233334,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 300,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "CH0069_my_event15_teapartytable",
-              "time": 9.6,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 404,
-              "floatParam": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "my_event15_teapartytable__MakeTrack_10059",
-      "furnitureId": "my_event15_teapartytable",
-      "furnitureGlb": "furniture/my_event15_teapartytable.glb",
-      "groupTrack": "MakeTrack_10059",
-      "duration": 22.533333,
-      "loop": true,
-      "multiStudent": false,
-      "furnitureTracks": [
-        {
-          "rootNode": "my_event15_teapartytable_Mesh",
-          "trackName": "my_event15_teapartytable",
-          "segments": [
-            {
-              "clip": "my_event15_teapartytable_Idle",
-              "start": 0.0,
-              "duration": 22.533333,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ]
-        }
-      ],
-      "studentSlots": [
         {
           "trackName": "10059",
           "studentCode": "ch0069",
@@ -41619,66 +43009,6 @@
       ]
     },
     {
-      "id": "my_event20_prayerchair__RequiredTrack_10061",
-      "furnitureId": "my_event20_prayerchair",
-      "furnitureGlb": "furniture/my_event20_prayerchair.glb",
-      "groupTrack": "RequiredTrack_10061",
-      "duration": 27.733333,
-      "loop": true,
-      "multiStudent": false,
-      "furnitureTracks": [
-        {
-          "rootNode": "my_event20_prayerchair_Mesh",
-          "trackName": "my_event20_prayerchair",
-          "segments": [
-            {
-              "clip": "my_event20_prayerchair_Idle",
-              "start": 0.0,
-              "duration": 27.733333,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ]
-        }
-      ],
-      "studentSlots": [
-        {
-          "trackName": "10061",
-          "studentCode": "sakurako_original",
-          "studentGlb": "Sakurako.glb",
-          "motionGlb": "furniture/motions/sakurako_original.glb",
-          "anchor": {
-            "position": [
-              0,
-              0,
-              0
-            ],
-            "quaternion": [
-              0,
-              0,
-              0,
-              1
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          "segments": [
-            {
-              "clip": "Sakurako_Original_Cafe_my_event20_prayerchair",
-              "start": 0.0,
-              "duration": 27.733333,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ],
-          "events": []
-        }
-      ]
-    },
-    {
       "id": "my_event20_prayerchair__AddTrack_10036",
       "furnitureId": "my_event20_prayerchair",
       "furnitureGlb": "furniture/my_event20_prayerchair.glb",
@@ -41821,6 +43151,175 @@
               "function": "SetMouthTile",
               "stringParam": "",
               "intParam": 401,
+              "floatParam": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_event20_prayerchair__RequiredTrack_10061",
+      "furnitureId": "my_event20_prayerchair",
+      "furnitureGlb": "furniture/my_event20_prayerchair.glb",
+      "groupTrack": "RequiredTrack_10061",
+      "duration": 27.733333,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event20_prayerchair_Mesh",
+          "trackName": "my_event20_prayerchair",
+          "segments": [
+            {
+              "clip": "my_event20_prayerchair_Idle",
+              "start": 0.0,
+              "duration": 27.733333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "10061",
+          "studentCode": "sakurako_original",
+          "studentGlb": "Sakurako.glb",
+          "motionGlb": "furniture/motions/sakurako_original.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "Sakurako_Original_Cafe_my_event20_prayerchair",
+              "start": 0.0,
+              "duration": 27.733333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": []
+        }
+      ]
+    },
+    {
+      "id": "my_event21_plantshelf__OnlyTrack_16000",
+      "furnitureId": "my_event21_plantshelf",
+      "furnitureGlb": "furniture/my_event21_plantshelf.glb",
+      "groupTrack": "OnlyTrack_16000",
+      "duration": 29.566667,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event21_plantshelf_Mesh",
+          "trackName": "my_event21_plantshelf",
+          "segments": [
+            {
+              "clip": "my_event21_plantshelf_Haruka_Original",
+              "start": 0.0,
+              "duration": 29.566667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "16000",
+          "studentCode": "haruka_original",
+          "studentGlb": "Haruka.glb",
+          "motionGlb": "furniture/motions/haruka_original.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
+              "start": 0.0,
+              "duration": 29.566667,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
+              "time": 0.0,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 100,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
+              "time": 6.7,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 705,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
+              "time": 9.600001,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 100,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
+              "time": 17.300003,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 402,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
+              "time": 18.16667,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 704,
+              "floatParam": 0.0
+            },
+            {
+              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
+              "time": 26.666668,
+              "function": "SetMouthTile",
+              "stringParam": "",
+              "intParam": 100,
               "floatParam": 0.0
             }
           ]
@@ -42002,115 +43501,6 @@
             {
               "clip": "CH0087_Cafe_my_event21_plantshelf_Idle",
               "time": 0.0,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 100,
-              "floatParam": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "my_event21_plantshelf__OnlyTrack_16000",
-      "furnitureId": "my_event21_plantshelf",
-      "furnitureGlb": "furniture/my_event21_plantshelf.glb",
-      "groupTrack": "OnlyTrack_16000",
-      "duration": 29.566667,
-      "loop": true,
-      "multiStudent": false,
-      "furnitureTracks": [
-        {
-          "rootNode": "my_event21_plantshelf_Mesh",
-          "trackName": "my_event21_plantshelf",
-          "segments": [
-            {
-              "clip": "my_event21_plantshelf_Haruka_Original",
-              "start": 0.0,
-              "duration": 29.566667,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ]
-        }
-      ],
-      "studentSlots": [
-        {
-          "trackName": "16000",
-          "studentCode": "haruka_original",
-          "studentGlb": "Haruka.glb",
-          "motionGlb": "furniture/motions/haruka_original.glb",
-          "anchor": {
-            "position": [
-              0,
-              0,
-              0
-            ],
-            "quaternion": [
-              0,
-              0,
-              0,
-              1
-            ],
-            "scale": [
-              1,
-              1,
-              1
-            ]
-          },
-          "segments": [
-            {
-              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
-              "start": 0.0,
-              "duration": 29.566667,
-              "clipIn": 0.0,
-              "timeScale": 1.0
-            }
-          ],
-          "events": [
-            {
-              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
-              "time": 0.0,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 100,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
-              "time": 6.7,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 705,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
-              "time": 9.600001,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 100,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
-              "time": 17.300003,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 402,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
-              "time": 18.16667,
-              "function": "SetMouthTile",
-              "stringParam": "",
-              "intParam": 704,
-              "floatParam": 0.0
-            },
-            {
-              "clip": "Haruka_Original_Cafe_my_event21_plantshelf",
-              "time": 26.666668,
               "function": "SetMouthTile",
               "stringParam": "",
               "intParam": 100,
