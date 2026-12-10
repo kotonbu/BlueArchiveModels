@@ -3071,7 +3071,7 @@
     "ch0114": {
       "studentGlb": "Tsukuyo.glb",
       "motionGlb": "furniture/motions/ch0114.glb",
-      "bytes": 1514104,
+      "bytes": 1515408,
       "clips": [
         "CH0114_Cafe_my_poolparty_01_b_pot_02_01"
       ]
@@ -3079,7 +3079,7 @@
     "ch0123": {
       "studentGlb": "Shigure (Hot Spring).glb",
       "motionGlb": "furniture/motions/ch0123.glb",
-      "bytes": 1901816,
+      "bytes": 1902884,
       "clips": [
         "CH0123_my_hotsprings_01_woodenbathtub"
       ]
@@ -3154,7 +3154,7 @@
     "ch0145": {
       "studentGlb": "Miyu.glb",
       "motionGlb": "furniture/motions/ch0145.glb",
-      "bytes": 625976,
+      "bytes": 626976,
       "clips": [
         "CH0145_Cafe_my_military_01_CH0145_chair_01"
       ]
@@ -3243,7 +3243,7 @@
     "ch0167": {
       "studentGlb": "Reisa.glb",
       "motionGlb": "furniture/motions/ch0167.glb",
-      "bytes": 324380,
+      "bytes": 325728,
       "clips": [
         "CH0167_my_seahouse_01_table_02"
       ]
@@ -3496,7 +3496,7 @@
     "ch0201": {
       "studentGlb": "Momoi (Maid).glb",
       "motionGlb": "furniture/motions/ch0201.glb",
-      "bytes": 4609496,
+      "bytes": 4610248,
       "clips": [
         "CH0201_Cafe_my_event068_sleepingcafebed_02",
         "CH0201_Cafe_my_event068_sleepingcafebed_01",
@@ -3609,7 +3609,7 @@
     "ch0219": {
       "studentGlb": "Eimi (Swimsuit).glb",
       "motionGlb": "furniture/motions/ch0219.glb",
-      "bytes": 1935312,
+      "bytes": 1936120,
       "clips": [
         "CH0219_my_event062_icepool_01"
       ]
@@ -3818,7 +3818,7 @@
     "ch0255": {
       "studentGlb": "Tsubaki (Guide).glb",
       "motionGlb": "furniture/motions/ch0255.glb",
-      "bytes": 2460276,
+      "bytes": 2460536,
       "clips": [
         "CH0255_Cafe_my_shoppingmall_01_bench_01"
       ]
@@ -3859,7 +3859,7 @@
     "ch0261": {
       "studentGlb": "Fubuki (Swimsuit).glb",
       "motionGlb": "furniture/motions/ch0261.glb",
-      "bytes": 2018752,
+      "bytes": 2019816,
       "clips": [
         "CH0261_my_event069_tubepump"
       ]
@@ -4003,7 +4003,7 @@
     "ch0284": {
       "studentGlb": "Yuuka (Pajama).glb",
       "motionGlb": "furniture/motions/ch0284.glb",
-      "bytes": 2598896,
+      "bytes": 2599400,
       "clips": [
         "CH284_Cafe_my_event075_beanbagblue_Idle",
         "CH284_Cafe_my_event075_beanbagblue_01"
@@ -4074,7 +4074,7 @@
     "ch0294": {
       "studentGlb": "Mika (Swimsuit).glb",
       "motionGlb": "furniture/motions/ch0294.glb",
-      "bytes": 4298716,
+      "bytes": 4299924,
       "clips": [
         "CH0294_my_event082_luxurybeachbed_01",
         "CH0294_my_event082_beachswing_01"
@@ -4497,7 +4497,7 @@
     "hinata_original": {
       "studentGlb": "Hinata.glb",
       "motionGlb": "furniture/motions/hinata_original.glb",
-      "bytes": 2425828,
+      "bytes": 2426092,
       "clips": [
         "Hinata_Original_Cafe_my_event20_prayerchair",
         "Hinata_Original_Cafe_my_gamecenter_01_p_sofa_01_01"
@@ -4514,7 +4514,7 @@
     "hoshino_original": {
       "studentGlb": "Hoshino.glb",
       "motionGlb": "furniture/motions/hoshino_original.glb",
-      "bytes": 1438772,
+      "bytes": 1439048,
       "clips": [
         "Hoshino_Original_Cafe_my_abydosclassroom_01_desk_03_01"
       ]
@@ -4546,7 +4546,7 @@
     "kaede_original": {
       "studentGlb": "Kaede.glb",
       "motionGlb": "furniture/motions/kaede_original.glb",
-      "bytes": 580292,
+      "bytes": 581748,
       "clips": [
         "Kaede_Original_Cafe_my_hotsprings_01_gachamachine_01"
       ]
@@ -4632,7 +4632,7 @@
     "moe_original": {
       "studentGlb": "Moe.glb",
       "motionGlb": "furniture/motions/moe_original.glb",
-      "bytes": 330900,
+      "bytes": 331396,
       "clips": [
         "Moe_Original_Cafe_my_military_01_moe_chair_01",
         "Moe_Original_Cafe_my_military_01_moe_chair_02"
