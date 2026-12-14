@@ -3873,7 +3873,7 @@
       ]
     },
     "ch0263": {
-      "studentGlb": "Shiroko\uff0aTerror.glb",
+      "studentGlb": "Shiroko＊Terror.glb",
       "motionGlb": "furniture/motions/ch0263.glb",
       "bytes": 5141300,
       "clips": [
@@ -6170,7 +6170,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face01_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6178,7 +6179,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face02_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6186,7 +6188,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6202,7 +6205,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face01_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6210,7 +6214,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face02_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6242,7 +6247,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face02_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6250,7 +6256,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6274,7 +6281,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face02_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6282,7 +6290,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6290,7 +6299,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face01_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6298,7 +6308,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face02_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6314,7 +6325,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face01_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6322,7 +6334,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face02_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6370,7 +6383,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face01_Outline"
             },
             {
               "clip": "CH0185_Cafe_my_autumnsports_01_mat_02_01",
@@ -6378,7 +6392,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0185_Face02_Outline"
             }
           ]
         }
@@ -8057,7 +8072,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 1,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face01_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8065,7 +8081,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face02_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8129,7 +8146,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face02_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8137,7 +8155,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 1,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face01_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8145,7 +8164,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face02_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8153,7 +8173,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 1,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face01_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8169,7 +8190,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 1,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face01_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8177,7 +8199,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face02_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8185,7 +8208,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face02_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8193,7 +8217,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 1,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face01_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8209,7 +8234,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face02_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01",
@@ -8217,7 +8243,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 1,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face01_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01_Idle",
@@ -8225,7 +8252,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 1,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face01_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01_Idle",
@@ -8233,7 +8261,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face02_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01_Idle",
@@ -8273,7 +8302,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 1,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face01_Outline"
             },
             {
               "clip": "CH0336_Cafe_my_carrier_01_door_01_01_Idle",
@@ -8281,7 +8311,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0336_Face02_Outline"
             }
           ]
         }
@@ -9791,7 +9822,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0205_Face01_Outline"
             },
             {
               "clip": "CH0205_Cafe_my_event058_icecreamtableset_01",
@@ -9799,7 +9831,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0205_Face_Outline"
             },
             {
               "clip": "CH0205_Cafe_my_event058_icecreamtableset_01",
@@ -9863,7 +9896,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0205_Face01_Outline"
             },
             {
               "clip": "CH0205_Cafe_my_event058_icecreamtableset_01",
@@ -9871,7 +9905,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0205_Face_Outline"
             },
             {
               "clip": "CH0205_Cafe_my_event058_icecreamtableset_01",
@@ -9887,7 +9922,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0205_Face01_Outline"
             },
             {
               "clip": "CH0205_Cafe_my_event058_icecreamtableset_01",
@@ -9895,7 +9931,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0205_Face_Outline"
             },
             {
               "clip": "CH0205_Cafe_my_event058_icecreamtableset_01",
@@ -12523,7 +12560,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0079_Hair01"
             },
             {
               "clip": "CH0079_Cafe_my_event064_chairmandesk_01",
@@ -12531,7 +12569,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0079_Hair02"
             },
             {
               "clip": "CH0079_Cafe_my_event064_chairmandesk_01",
@@ -12688,7 +12727,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "Ibuki_Original_Face_Outline"
             },
             {
               "clip": "my_event064_kidstableset_Ibuki",
@@ -12696,7 +12736,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "Ibuki_Original_Face01_Outline"
             },
             {
               "clip": "my_event064_kidstableset_Ibuki",
@@ -12816,7 +12857,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "Ibuki_Original_Face01_Outline"
             },
             {
               "clip": "my_event064_kidstableset_Ibuki",
@@ -12824,7 +12866,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "Ibuki_Original_Face_Outline"
             },
             {
               "clip": "my_event064_kidstableset_Ibuki",
@@ -12832,7 +12875,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "Ibuki_Original_Face01_Outline"
             },
             {
               "clip": "my_event064_kidstableset_Ibuki",
@@ -12840,7 +12884,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "Ibuki_Original_Face_Outline"
             },
             {
               "clip": "my_event064_kidstableset_Ibuki",
@@ -15414,7 +15459,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0189_Face02_Outline"
             },
             {
               "clip": "CH0189_my_event068_bbqgrill",
@@ -15422,7 +15468,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0189_Face_Outline"
             },
             {
               "clip": "CH0189_my_event068_bbqgrill",
@@ -15430,7 +15477,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0189_Face01_Outline"
             },
             {
               "clip": "CH0189_my_event068_bbqgrill",
@@ -17766,7 +17814,7 @@
         {
           "trackName": "10100",
           "studentCode": "ch0263",
-          "studentGlb": "Shiroko\uff0aTerror.glb",
+          "studentGlb": "Shiroko＊Terror.glb",
           "motionGlb": "furniture/motions/ch0263.glb",
           "anchor": {
             "position": [
@@ -19696,7 +19744,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body02"
             },
             {
               "clip": "CH0139_my_event072_throne_02_Idle",
@@ -19704,7 +19753,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body01"
             },
             {
               "clip": "CH0139_my_event072_throne_02_01",
@@ -19712,7 +19762,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body02"
             },
             {
               "clip": "CH0139_my_event072_throne_02_01",
@@ -19720,7 +19771,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body01"
             },
             {
               "clip": "CH0139_my_event072_throne_02_01",
@@ -19776,7 +19828,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body02"
             },
             {
               "clip": "CH0139_my_event072_throne_02_02",
@@ -19784,7 +19837,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body01"
             },
             {
               "clip": "CH0139_my_event072_throne_02_02",
@@ -19808,7 +19862,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body02"
             },
             {
               "clip": "CH0139_my_event072_throne_02_03",
@@ -19816,7 +19871,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body01"
             },
             {
               "clip": "CH0139_my_event072_throne_02_03",
@@ -19931,7 +19987,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body02"
             },
             {
               "clip": "CH0139_my_event072_throne_01_01",
@@ -19939,7 +19996,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body01"
             },
             {
               "clip": "CH0139_my_event072_throne_01_01",
@@ -19963,7 +20021,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body02"
             },
             {
               "clip": "CH0139_my_event072_throne_01_02",
@@ -19971,7 +20030,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body01"
             },
             {
               "clip": "CH0139_my_event072_throne_01_02",
@@ -20011,7 +20071,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body02"
             },
             {
               "clip": "CH0139_my_event072_throne_01_03",
@@ -20019,7 +20080,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0139_Body01"
             }
           ]
         }
@@ -22109,7 +22171,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0238_Face01"
             },
             {
               "clip": "CH0238_my_event074_noticeboard",
@@ -22125,7 +22188,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 8,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0238_Face02"
             },
             {
               "clip": "CH0238_my_event074_noticeboard",
@@ -22181,7 +22245,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0238_Face01"
             },
             {
               "clip": "CH0238_my_event074_noticeboard",
@@ -22189,7 +22254,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 8,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0238_Face02"
             },
             {
               "clip": "CH0238_my_event074_noticeboard",
@@ -22197,7 +22263,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0238_Face01"
             },
             {
               "clip": "CH0238_my_event074_noticeboard",
@@ -22205,7 +22272,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 8,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0238_Face02"
             },
             {
               "clip": "CH0238_my_event074_noticeboard",
@@ -23834,7 +23902,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -23842,7 +23911,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face01_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -23858,7 +23928,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_01",
@@ -23866,7 +23937,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face01_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_01",
@@ -23914,7 +23986,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_02",
@@ -23922,7 +23995,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face01_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_02",
@@ -24034,7 +24108,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -24042,7 +24117,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face01_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -24058,7 +24134,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -24066,7 +24143,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face01_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -24082,7 +24160,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -24090,7 +24169,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face01_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -24106,7 +24186,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -24114,7 +24195,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0286_Face01_Outline"
             },
             {
               "clip": "CH0286_Cafe_my_event077_table_02_Idle",
@@ -25432,7 +25514,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25440,7 +25523,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25448,7 +25532,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25472,7 +25557,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25480,7 +25566,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25488,7 +25575,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25504,7 +25592,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25512,7 +25601,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25520,7 +25610,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25536,7 +25627,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25544,7 +25636,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25552,7 +25645,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25568,7 +25662,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25576,7 +25671,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25584,7 +25680,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25592,7 +25689,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25600,7 +25698,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25608,7 +25707,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25624,7 +25724,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25632,7 +25733,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25640,7 +25742,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25664,7 +25767,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25672,7 +25776,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25680,7 +25785,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25688,7 +25794,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25696,7 +25803,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25704,7 +25812,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25720,7 +25829,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25728,7 +25838,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25736,7 +25847,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25752,7 +25864,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25760,7 +25873,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_01",
@@ -25768,7 +25882,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25784,7 +25899,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25792,7 +25908,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25800,7 +25917,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25824,7 +25942,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25832,7 +25951,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25840,7 +25960,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25864,7 +25985,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face02_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25872,7 +25994,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face01_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -25880,7 +26003,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0288_Face_Outline"
             },
             {
               "clip": "CH0288_Cafe_my_event079_ticketbarrier_Idle",
@@ -26742,7 +26866,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0291_Face_02"
             },
             {
               "clip": "CH0291_Cafe_my_event082_breakingwatermelon_02",
@@ -26750,7 +26875,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0291_Face_01"
             },
             {
               "clip": "CH0291_Cafe_my_event082_breakingwatermelon_02",
@@ -27128,7 +27254,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0291_Face_01"
             },
             {
               "clip": "CH0291_Cafe_my_event082_breakingwatermelon_03",
@@ -27136,7 +27263,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0291_Face_02"
             },
             {
               "clip": "CH0291_Cafe_my_event082_breakingwatermelon_03",
@@ -29566,7 +29694,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0326_Face02"
             },
             {
               "clip": "CH0326_Cafe_my_event085_giveawaytable_02",
@@ -29574,7 +29703,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0326_Face01"
             },
             {
               "clip": "CH0326_Cafe_my_event085_giveawaytable_02",
@@ -29766,7 +29896,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0326_Face02"
             },
             {
               "clip": "CH0326_Cafe_my_event085_giveawaytable_02_Idle",
@@ -29774,7 +29905,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0326_Face01"
             }
           ]
         }
@@ -29990,7 +30122,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0326_Face02"
             },
             {
               "clip": "CH0326_Cafe_my_event085_giveawaytable_03",
@@ -30006,7 +30139,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0326_Face01"
             },
             {
               "clip": "CH0326_Cafe_my_event085_giveawaytable_03",
@@ -31086,7 +31220,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0228_Prop02_Outline"
             },
             {
               "clip": "CH0228_Cafe_my_event086_salesdesk_01",
@@ -31270,7 +31405,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0228_Prop02_Outline"
             },
             {
               "clip": "CH0228_Cafe_my_event086_salesdesk_02",
@@ -31406,7 +31542,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0228_Prop02_Outline"
             },
             {
               "clip": "CH0228_Cafe_my_event086_salesdesk_Idle",
@@ -31502,7 +31639,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0228_Prop02_Outline"
             },
             {
               "clip": "CH0228_Cafe_my_event086_salesdesk_Idle",
@@ -31598,7 +31736,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0228_Prop02_Outline"
             },
             {
               "clip": "CH0228_Cafe_my_event086_salesdesk_Idle",
@@ -31825,7 +31964,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0297_Arm02_Mesh"
             },
             {
               "clip": "CH0297_Cafe_my_event087_dressroom_01_01",
@@ -31833,7 +31973,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0297_Arm01_Mesh"
             },
             {
               "clip": "CH0297_Cafe_my_event087_dressroom_01_01",
@@ -31865,7 +32006,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0297_Arm02_Mesh"
             },
             {
               "clip": "CH0297_Cafe_my_event087_dressroom_01_02",
@@ -31873,7 +32015,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0297_Arm01_Mesh"
             },
             {
               "clip": "CH0297_Cafe_my_event087_dressroom_01_02",
@@ -33077,7 +33220,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0334_Body"
             },
             {
               "clip": "Cafe_CH0334_my_event088_maintenancestation_01",
@@ -33085,7 +33229,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0334_Arms_Body"
             },
             {
               "clip": "Cafe_CH0334_my_event088_maintenancestation_01",
@@ -33525,7 +33670,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0334_Body"
             },
             {
               "clip": "Cafe_CH0334_my_event088_retractwindow_01",
@@ -33541,7 +33687,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0334_Arms_Body"
             },
             {
               "clip": "Cafe_CH0334_my_event088_retractwindow_01",
@@ -33605,7 +33752,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0334_Body"
             },
             {
               "clip": "Cafe_CH0334_my_event088_retractwindow_01_Idle",
@@ -33613,7 +33761,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0334_Arms_Body"
             }
           ]
         }
@@ -33887,7 +34036,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0310_Face01_Mesh"
             },
             {
               "clip": "CH0310_Cafe_my_event089_boardgamespace_01",
@@ -33895,7 +34045,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0310_Face02_Mesh"
             },
             {
               "clip": "CH0310_Cafe_my_event089_boardgamespace_01",
@@ -34039,7 +34190,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0310_Face02_Mesh"
             },
             {
               "clip": "CH0310_Cafe_my_event089_boardgamespace_01",
@@ -34047,7 +34199,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0310_Face01_Mesh"
             },
             {
               "clip": "CH0310_Cafe_my_event089_boardgamespace_01",
@@ -34063,7 +34216,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0310_Face01_Mesh"
             },
             {
               "clip": "CH0310_Cafe_my_event089_boardgamespace_01",
@@ -34071,7 +34225,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0310_Face02_Mesh"
             },
             {
               "clip": "CH0310_Cafe_my_event089_boardgamespace_01",
@@ -34186,7 +34341,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 0,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0337_Weapon"
             },
             {
               "clip": "CH0337_Cafe_my_event089_multitable_01",
@@ -34522,7 +34678,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 0,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0337_Weapon"
             },
             {
               "clip": "CH0337_Cafe_my_event089_multitable_01_Idle",
@@ -35605,7 +35762,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0172_Halo"
             },
             {
               "clip": "CH0172_Cafe_my_event091_strategytable_01",
@@ -35613,7 +35771,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0172_Hand01_Mesh"
             },
             {
               "clip": "CH0172_Cafe_my_event091_strategytable_01",
@@ -35629,7 +35788,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0172_Lunchbox_Prop"
             },
             {
               "clip": "CH0172_Cafe_my_event091_strategytable_01",
@@ -35741,7 +35901,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0172_Halo"
             },
             {
               "clip": "CH0172_Cafe_my_event091_strategytable_01",
@@ -35749,7 +35910,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0172_Hand01_Mesh"
             },
             {
               "clip": "CH0172_Cafe_my_event091_strategytable_01",
@@ -35765,7 +35927,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0172_Lunchbox_Prop"
             }
           ]
         }
@@ -36039,7 +36202,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 10,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0174_Halo"
             },
             {
               "clip": "CH0174_Cafe_my_event091_strategytable_01",
@@ -36630,7 +36794,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0355_02_Face02_Mesh"
             },
             {
               "clip": "CH0355_02_Cafe_my_event093_dioramapool_02",
@@ -36638,7 +36803,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0355_02_Face01_Mesh"
             },
             {
               "clip": "CH0355_02_Cafe_my_event093_dioramapool_02",
@@ -36924,7 +37090,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face03_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01_Idle",
@@ -36932,7 +37099,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face02_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01_Idle",
@@ -36940,7 +37108,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face01_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01_Idle",
@@ -36956,7 +37125,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face03_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01",
@@ -36964,7 +37134,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face02_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01",
@@ -36972,7 +37143,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face01_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01",
@@ -37020,7 +37192,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face03_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01",
@@ -37028,7 +37201,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face01_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01",
@@ -37036,7 +37210,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face02_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01",
@@ -37068,7 +37243,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face03_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01",
@@ -37076,7 +37252,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face02_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01",
@@ -37084,7 +37261,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face01_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01",
@@ -37124,7 +37302,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face03_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01_Idle",
@@ -37132,7 +37311,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face02_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01_Idle",
@@ -37140,7 +37320,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0348_Face01_Mesh"
             },
             {
               "clip": "CH0348_Cafe_my_event094_beachparty_01_Idle",
@@ -38855,7 +39036,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0368_Prop"
             },
             {
               "clip": "CH0368_Cafe_my_event095_divingpool_01",
@@ -38863,7 +39045,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0368_Body_02"
             }
           ]
         }
@@ -39037,7 +39220,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0368_Prop"
             },
             {
               "clip": "CH0368_Cafe_my_event095_divingpool_01",
@@ -39045,7 +39229,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0368_Body_02"
             }
           ]
         },
@@ -39587,7 +39772,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 10,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body02_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01",
@@ -39595,7 +39781,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 9,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body01_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01",
@@ -39851,7 +40038,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 10,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body02_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01",
@@ -39859,7 +40047,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 9,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body01_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01_Idle",
@@ -39875,7 +40064,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 10,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body02_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01_Idle",
@@ -39883,7 +40073,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 9,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body01_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01_Idle",
@@ -39907,7 +40098,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 10,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body02_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01_Idle",
@@ -39915,7 +40107,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 9,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body01_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01_Idle",
@@ -39931,7 +40124,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 10,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body02_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01_Idle",
@@ -39939,7 +40133,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 9,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body01_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01_Idle",
@@ -39963,7 +40158,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 10,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body02_Mesh"
             },
             {
               "clip": "CH0252_Cafe_my_event096_metalstage_01_Idle",
@@ -39971,7 +40167,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 9,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0252_Body01_Mesh"
             }
           ]
         }
@@ -45036,7 +45233,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0198_Face_Outline"
             },
             {
               "clip": "CH0198_my_gamecenter_01_p_dollcrane_01",
@@ -45044,7 +45242,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0198_Face01_Outline"
             },
             {
               "clip": "CH0198_my_gamecenter_01_p_dollcrane_01",
@@ -45116,7 +45315,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0198_Face01_Outline"
             },
             {
               "clip": "CH0198_my_gamecenter_01_p_dollcrane_01",
@@ -45124,7 +45324,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0198_Face_Outline"
             },
             {
               "clip": "CH0198_my_gamecenter_01_p_dollcrane_01",
@@ -45148,7 +45349,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0198_Face01_Outline"
             },
             {
               "clip": "CH0198_my_gamecenter_01_p_dollcrane_01",
@@ -45156,7 +45358,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0198_Face_Outline"
             },
             {
               "clip": "CH0198_my_gamecenter_01_p_dollcrane_01",
@@ -51356,7 +51559,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 2,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0088_Weapon"
             },
             {
               "clip": "CH0088_Cafe_my_hotsprings_01_woodenbathtub",
@@ -52594,7 +52798,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0280_Face02_Outline"
             },
             {
               "clip": "CH0280_Cafe_my_millenniumlounge_01_escalator_Idle",
@@ -52602,7 +52807,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0280_Face_Outline"
             },
             {
               "clip": "CH0280_Cafe_my_millenniumlounge_01_escalator_Idle",
@@ -52610,7 +52816,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0280_Face01_Outline"
             },
             {
               "clip": "CH0280_Cafe_my_millenniumlounge_01_escalator_Idle",
@@ -52626,7 +52833,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 6,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0280_Face01_Outline"
             },
             {
               "clip": "CH0280_Cafe_my_millenniumlounge_01_escalator",
@@ -52634,7 +52842,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 7,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0280_Face02_Outline"
             },
             {
               "clip": "CH0280_Cafe_my_millenniumlounge_01_escalator",
@@ -52642,7 +52851,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 5,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0280_Face_Outline"
             },
             {
               "clip": "CH0280_Cafe_my_millenniumlounge_01_escalator",
@@ -54179,7 +54389,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 9,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0192_Body_Face01_Outline"
             },
             {
               "clip": "CH0192_my_newyearpath_table_02",
@@ -54187,7 +54398,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 10,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0192_Body_Face_Outline"
             },
             {
               "clip": "CH0192_my_newyearpath_table_02",
@@ -56184,7 +56396,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0089_Face_Outline"
             },
             {
               "clip": "CH0089_Cafe_my_seahouse_01_table_02_01",
@@ -56200,7 +56413,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "CH0089_Face01_Outline"
             },
             {
               "clip": "CH0089_Cafe_my_seahouse_01_table_02_01",
@@ -56675,7 +56889,8 @@
               "function": "AniEvt_EnableChildRenderer",
               "stringParam": "",
               "intParam": 3,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "Hoshino_Swimsuit_Body01"
             },
             {
               "clip": "Hoshino_Swimsuit_Cafe_my_seahouse_01_tubes_01",
@@ -56683,7 +56898,8 @@
               "function": "AniEvt_DisableChildRenderer",
               "stringParam": "",
               "intParam": 4,
-              "floatParam": 0.0
+              "floatParam": 0.0,
+              "rendererName": "Hoshino_Swimsuit_Body02"
             },
             {
               "clip": "Hoshino_Swimsuit_Cafe_my_seahouse_01_tubes_01",
